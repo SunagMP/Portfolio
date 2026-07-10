@@ -287,6 +287,31 @@
       border-color: var(--ink);
     }
 
+    /* --------  RESUME BUTTON  -------- */
+    .resume-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 8px 14px;
+      border: 1.5px solid var(--ink);
+      background: var(--accent);
+      color: #F4EFE4;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform .18s ease, box-shadow .18s ease, background .15s;
+      white-space: nowrap;
+    }
+
+    .resume-btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 4px 4px 0 var(--ink);
+      background: var(--orange);
+    }
+
     /* --------  HERO  -------- */
     .hero {
       display: grid;
