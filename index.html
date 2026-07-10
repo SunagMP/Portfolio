@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunag MP — AI/ML Engineer · portfolio</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232B44FF'/%3E%3Ctext x='50%25' y='58%25' font-family='Georgia,serif' font-size='20' font-style='italic' fill='%23F4EFE4' text-anchor='middle' dominant-baseline='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="blobs" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <div class="shell">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <a href="#" class="brand" aria-label="Sunag MP home">
+        <div class="mark" aria-hidden="true">S</div>
+        <div class="id"><b>Sunag&nbsp;MP</b> — AI/ML Engineer</div>
+      </a>
+      <span class="status" aria-live="polite">
+        <span class="dot" aria-hidden="true"></span>
+        Available · Bangalore
+      </span>
+      <button class="toggle" id="themeToggle" type="button">Toggle theme</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Introduction">
+      <div class="col-l stickers">
+        <div class="eyebrow">
+          <span>Portfolio · v2026.07</span>
+          <span class="sep">/</span>
+          <span>AI/ML Engineer @ Unisys</span>
+        </div>
+        <h1 class="name" aria-label="Sunag M P">
+          <span class="reveal" style="animation-delay:.05s">Sunag</span>
+          <span class="row2">
+            <span class="reveal" style="animation-delay:.15s">M</span><span class="amp reveal"
+              style="animation-delay:.22s"> </span><span class="reveal" style="animation-delay:.28s">P</span>
+            <span class="and reveal" style="animation-delay:.4s">— building</span>
+          </span>
+          <span class="reveal row2" style="animation-delay:.5s"><span class="under">agentic</span> <span
+              class="peek">AI.</span></span>
+        </h1>
+        <p class="lede">
+          I ship agents that <em>actually reach for the right tool</em> — MCP servers, multi-cloud agent platforms, and
+          RAG systems that don't hallucinate their way through a demo.
+        </p>
+        <div class="sticker b" aria-hidden="true">MCP · RAG · Agents</div>
+      </div>
+
+      <!-- CHAT -->
+      <div class="col-r">
+        <div class="chat-label"><span class="arrow">↳</span> Ask me anything</div>
+        <div class="chatframe" role="region" aria-label="Interactive chat with Sunag's AI twin">
+          <div class="bar">
+            <span class="traffic" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="path">sunag<span style="color:var(--yellow)">.ai</span> / interview_mode.exe</span>
+            <span class="live">Live</span>
+          </div>
+          <div class="chatlog" id="chatlog" aria-live="polite">
+            <div class="msg" id="firstBot">
+              <div class="who">Sunag.ai</div>
+              <div class="bubble">
+                Hey — I'm a small AI twin of Sunag, briefed on his work and warmed up for interview questions. Pick one
+                below, or ask your own by clicking a prompt.
+                <br><br>
+                <span class="mono" style="color:var(--muted);font-size:13px;">Try: "Why should we hire you?" —
+                  recruiters usually start there.</span>
+              </div>
+            </div>
+          </div>
+          <div class="prompts" role="group" aria-label="Suggested questions" id="prompts">
+            <button class="prompt" data-q="1">Tell me about yourself</button>
+            <button class="prompt" data-q="2">Most impressive project?</button>
+            <button class="prompt" data-q="3">Why should we hire you?</button>
+            <button class="prompt" data-q="4">Experience with agentic AI?</button>
+            <button class="prompt" data-q="5">What do you bring to a team?</button>
+            <button class="prompt" data-q="6">Where in 3 years?</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>MCP</span><span class="star">✺</span><span>RAG</span><span class="star">✺</span><span>Azure AI
+          Foundry</span><span class="star">✺</span><span>AWS Bedrock AgentCore</span><span
+          class="star">✺</span><span>LangGraph</span><span class="star">✺</span><span>FastAPI</span><span
+          class="star">✺</span><span>FastMCP</span><span class="star">✺</span><span>DVC + LMflow</span><span
+          class="star">✺</span>
+        <span>MCP</span><span class="star">✺</span><span>RAG</span><span class="star">✺</span><span>Azure AI
+          Foundry</span><span class="star">✺</span><span>AWS Bedrock AgentCore</span><span
+          class="star">✺</span><span>LangGraph</span><span class="star">✺</span><span>FastAPI</span><span
+          class="star">✺</span><span>FastMCP</span><span class="star">✺</span><span>DVC + LMflow</span><span
+          class="star">✺</span>
+      </div>
+    </div>
+
+    <!-- COUNTERS -->
+    <div class="counters" role="list">
+      <div class="counter" role="listitem">
+        <div class="n"><span data-count="9">0</span>.<span data-count="19">0</span></div>
+        <div class="l">CGPA · CMR-IT</div>
+        <div class="sub">B.E. Information Science &amp; Engineering · <b>2021–2025</b>.</div>
+      </div>
+      <div class="counter" role="listitem">
+        <div class="n"><span data-count="3">0</span><span class="suffix">clouds</span></div>
+        <div class="l">Wired in production</div>
+        <div class="sub"><b>Azure</b> · <b>AWS</b> · <b>Wiz</b> — all live in shipped agent platforms.</div>
+      </div>
+      <div class="counter" role="listitem">
+        <div class="n"><span data-count="4">0</span><span class="suffix">domains</span></div>
+        <div class="l">MCP tool families built</div>
+        <div class="sub">Azure Security Tool · Key-Vault Action Tools · Web Scrapping · AWS Cost Tool — end-to-end, from
+          spec.</div>
+      </div>
+      <div class="counter" role="listitem">
+        <div class="n"><span data-count="3">0</span><span class="suffix">stamps</span></div>
+        <div class="l">Fresh certifications</div>
+        <div class="sub"><em>Claude Certified Architect</em> · Boomi Integration Dev · Data World Steward.</div>
+      </div>
+    </div>
+
+    <!-- CURRENTLY -->
+    <section id="currently" aria-labelledby="h-currently">
+      <div class="head">
+        <div class="num">Chapter <b>01</b> · Currently</div>
+        <h2 id="h-currently">Projects I worked on <em>at Unisys.</em></h2>
+      </div>
+
+      <article class="brief">
+        <div class="flag" aria-hidden="true">First project ⚡</div>
+        <div class="meta">
+          <div class="row"><span class="k">Kind</span><span class="v">Foundation research + build</span></div>
+          <div class="row"><span class="k">Stack</span><span class="v">FastMCP · Python · JSON-RPC</span></div>
+          <div class="row"><span class="k">Status</span><span class="v">Shipped ✓</span></div>
+        </div>
+        <div>
+          <h3>MCP Server &amp; Client — from spec to shipped.<span class="sub">Learning the Model Context Protocol by
+              building it end-to-end.</span></h3>
+          <p>Started from the MCP spec — how a client discovers tools, how the LLM chooses one, how a server responds —
+            and ended with a working server exposing four tool families and a client wiring them into an agent loop.</p>
+          <ul>
+            <li><b>Web scraping</b> — Crawl4AI with BFS deep-crawl, markdown-normalised outputs.</li>
+            <li><b>Multi-provider DB ops</b> — one tool surface over Postgres, MySQL, SQL Server, MongoDB.</li>
+            <li><b>PDF knowledge-base tools</b> — ingest, chunk, retrieve, and answer grounded in the source.</li>
+          </ul>
+          <p>Followed with a study of the four tool-calling patterns — <b>simple, sequential, parallel, complex</b> —
+            and how each shapes latency, cost, and error surface.</p>
+          <div class="tags">
+            <span class="tag hot">MCP</span>
+            <span class="tag hot">FastMCP</span>
+            <span class="tag">Crawl4AI</span>
+            <span class="tag">ChromaDB</span>
+            <span class="tag">LangChain</span>
+            <span class="tag">Python</span>
+            <span class="tag">JSON-RPC</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="brief">
+        <div class="meta">
+          <div class="row"><span class="k">Kind</span><span class="v">Multi-cloud agent platform</span></div>
+          <div class="row"><span class="k">Stack</span><span class="v">Azure AI Foundry · FastAPI · Vite/React 19 ·
+              AKS</span></div>
+          <div class="row"><span class="k">Auth</span><span class="v">Microsoft Entra ID (MSAL)</span></div>
+          <div class="row"><span class="k">Deploy</span><span class="v">Azure Workload Identity + Key Vault</span></div>
+        </div>
+        <div>
+          <h3>Digital Agents Platform.<span class="sub">Chat-driven security &amp; ops across Azure, AWS, and
+              Wiz.</span></h3>
+          <p>An agentic platform where operators sign in with SSO and hand cloud investigation and remediation off to AI
+            agents. Three independently-versioned services — FastAPI Backend + API Security, React Frontend, FastMCP
+            data-tools server — deployed together to AKS.</p>
+          <ul>
+            <li>Agents run on <b>Azure AI Foundry</b>; per-user cloud credentials resolve at request time from Key Vault
+              via an <code class="mono">X-Connector-ID</code> header.</li>
+            <li>Risky tool calls gated behind <b>human-in-the-loop approval</b> — the Foundry run loop cancels and
+              surfaces an approval dialog before executing.</li>
+            <li>Secrets bootstrapped from Key Vault into env at process start; strict ordering in <code
+                class="mono">main.py</code> so no import ever reads a missing key.</li>
+            <li><b>Action tools auto-discovered by docstring marker</b> — new tools ship without manual registration.
+            </li>
+            <li><b>Connector name = Key Vault secret name</b>, constrained and idempotently enforced at startup.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag hot">Azure AI Foundry</span>
+            <span class="tag hot">MCP</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">React 19</span>
+            <span class="tag">Express BFF</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Key Vault</span>
+            <span class="tag">AKS · Workload Identity</span>
+            <span class="tag warm">HITL Approval</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="brief">
+        <div class="meta">
+          <div class="row"><span class="k">Kind</span><span class="v">Build · Operate · Observe</span></div>
+          <div class="row"><span class="k">Stack</span><span class="v">AWS Bedrock AgentCore · FastAPI · React 19</span>
+          </div>
+          <div class="row"><span class="k">Auth</span><span class="v">Azure AD · Unisys Token API</span></div>
+          <div class="row"><span class="k">My work</span><span class="v">Discovery · Orchestrator · Control tower ·
+              RBAC</span></div>
+        </div>
+        <div>
+          <h3>UIA — Unisys Intelligence Accelerator.<span class="sub">Management, chat, and observability for agents
+              running on AWS.</span></h3>
+          <p>The management, chat, and observability UI plus its API gateway for agents running on <b>AWS Bedrock
+              AgentCore</b>. Three workspaces — Build (catalogs, MCP servers, connectors, workflows), Operate (streaming
+            chat + deployed workflows), and Observability (CloudWatch + X-Ray telemetry).</p>
+          <ul>
+            <li><b>Agent discovery</b> — pull agents registered on other platforms, verify compatibility, and make them
+              callable inside our environment through the same UI.</li>
+            <li><b>Goal-driven workflow creation</b> — an orchestrator that takes a stated goal and dynamically decides
+              <em>which agents</em> to chain together to reach it.</li>
+            <li><b>Workflows: authored blueprints</b> in Build get promoted into the Operate runtime via a "Deploy"
+              step.</li>
+            <li><b>Control tower</b> — a customization surface for tuning agents and workflows (prompts, tool bindings,
+              guardrails) without redeploying.</li>
+            <li><b>Teams &amp; RBAC</b> — user and team management with role-based access control for assigning and
+              distributing agents across the org.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag hot">AWS Bedrock AgentCore</span>
+            <span class="tag hot">Orchestrator</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">React 19</span>
+            <span class="tag">WebSocket · SSE</span>
+            <span class="tag">RBAC</span>
+            <span class="tag">asyncpg</span>
+            <span class="tag">MSAL</span>
+            <span class="tag warm">Control tower</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- INDEPENDENT -->
+    <section id="independent" aria-labelledby="h-independent">
+      <div class="head">
+        <div class="num">Chapter <b>02</b> · Independent</div>
+        <h2 id="h-independent">Side work — <em>RAG</em>, <span class="u">MLOps</span>, and small useful things.</h2>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="kicker">RAG · Web crawling</div>
+          <h4>Web Whisper — chat with any site, doc, or GitHub repo.</h4>
+          <p>An LLM-powered RAG chat that crawls a target with Crawl4AI (BFS deep-crawl), normalises to markdown, embeds
+            into ChromaDB, and answers grounded questions through a Streamlit UI.</p>
+          <div class="tags">
+            <span class="tag">Crawl4AI</span><span class="tag">Groq LLM</span><span class="tag">OpenAI Embed</span><span
+              class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Streamlit</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="kicker">Multi-modal RAG</div>
+          <h4>You School — an AI study buddy for PDFs and YouTube.</h4>
+          <p>Upload a PDF or paste a YouTube link and get contextual Q&amp;A, quiz generation, topic-wise abstract
+            notes, and video summaries — all under one Streamlit interface.</p>
+          <div class="tags">
+            <span class="tag">LangChain</span><span class="tag">Gemini</span><span class="tag">PyPDF2</span><span
+              class="tag">YouTube API</span><span class="tag">Streamlit</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="kicker">Production ML · CI/CD</div>
+          <h4>Vehicle Insurance Prediction — end-to-end pipeline.</h4>
+          <p>A modular ML system with a Random Forest classifier, MongoDB ingestion, DVC-orchestrated pipelines, MLflow
+            tracking, GitHub-Actions CI/CD, and a FastAPI endpoint serving real-time predictions.</p>
+          <div class="tags">
+            <span class="tag hot">MLflow</span><span class="tag hot">DVC</span><span class="tag">Sklearn</span><span
+              class="tag">GitHub Actions</span><span class="tag">FastAPI</span><span class="tag">MongoDB</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="kicker">MLOps</div>
+          <h4>Diabetes Prediction — automated DVC pipeline.</h4>
+          <p>A Balanced Random Forest tuned for class imbalance, wrapped in a fully automated modular pipeline (ingest →
+            preprocess → engineer → train → evaluate → deploy) with a FastAPI serving layer.</p>
+          <div class="tags">
+            <span class="tag">DVC</span><span class="tag">MLflow</span><span class="tag">Sklearn</span><span
+              class="tag">FastAPI</span><span class="tag">Python logging</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="kicker">Regression · Scraping</div>
+          <h4>Used Car Price Predictor — ML web app.</h4>
+          <p>A regressor for used-car resale value trained on Car24-scraped data. Two front doors — a Streamlit UI for
+            users and a FastAPI <code class="mono">/predict</code> endpoint for programmatic access.</p>
+          <div class="tags">
+            <span class="tag">Sklearn</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span
+              class="tag">BeautifulSoup</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="kicker">Automation · No-code</div>
+          <h4>Customer Feedback Automation with n8n.</h4>
+          <p>An n8n workflow that classifies inbound feedback by sentiment, category, and urgency; drafts personalised
+            email responses via OpenAI; routes critical issues to teams; and logs everything to Excel.</p>
+          <div class="tags">
+            <span class="tag warm">n8n</span><span class="tag">OpenAI</span><span class="tag">Webhook · HTTP</span><span
+              class="tag">Excel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <div class="manifesto">
+      <div class="quote-mark" aria-hidden="true">"</div>
+      <p>I like <em>systems that reason</em>, tools that stay honest, and code that ships.</p>
+      <p>I'd rather cut a small correct version than plan a perfect one — the ML pipelines run, the agents call real
+        APIs, the platforms hold up in production.</p>
+      <span class="sig">— Sunag M P · working principle</span>
+    </div>
+
+    <!-- TOOLKIT -->
+    <section id="toolkit" aria-labelledby="h-toolkit" style="margin-top:96px;">
+      <div class="head">
+        <div class="num">Chapter <b>03</b> · Toolkit</div>
+        <h2 id="h-toolkit">What I reach for — <em>and what I reach for often.</em></h2>
+      </div>
+      <div class="toolkit">
+        <div class="tk-row">
+          <div class="lbl">Agentic &amp; LLM</div>
+          <div class="items">
+            <span class="hot">MCP</span><span class="hot">LangChain</span><span class="hot">LangGraph</span><span
+              class="hot">RAG</span><span>Azure AI Foundry</span><span>AWS Bedrock
+              AgentCore</span><span>Crawl4AI</span><span>Pydantic</span><span>Large Language Models</span>
+          </div>
+        </div>
+        <div class="tk-row">
+          <div class="lbl">Backend</div>
+          <div class="items">
+            <span
+              class="hot">FastAPI</span><span>Uvicorn</span><span>Starlette</span><span>httpx</span><span>asyncpg</span><span>Python
+              3.11+</span>
+          </div>
+        </div>
+        <div class="tk-row">
+          <div class="lbl">Data &amp; storage</div>
+          <div class="items">
+            <span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>ChromaDB</span><span>Vector
+              DB</span><span>Graph DB</span>
+          </div>
+        </div>
+        <div class="tk-row">
+          <div class="lbl">MLOps</div>
+          <div class="items">
+            <span class="hot">MLflow</span><span class="hot">DVC</span><span>GitHub
+              Actions</span><span>Docker</span><span>Kubernetes</span><span>Scikit-learn</span><span>Pandas</span>
+          </div>
+        </div>
+        <div class="tk-row">
+          <div class="lbl">Cloud &amp; auth</div>
+          <div class="items">
+            <span>Azure (AKS · Key Vault · Entra ID)</span><span>AWS (Bedrock · IAM · CloudWatch ·
+              X-Ray)</span><span>MSAL</span><span>Managed Identity</span>
+          </div>
+        </div>
+        <div class="tk-row">
+          <div class="lbl">Languages</div>
+          <div class="items">
+            <span>Python</span><span>C</span><span>C++</span><span>SQL</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+        <div class="tk-row">
+          <div class="lbl">Tooling &amp; workflow</div>
+          <div class="items">
+            <span>Claude</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>JupyterLab</span><span
+              class="warm">n8n</span><span>Boomi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTS -->
+    <section id="certs" aria-labelledby="h-certs">
+      <div class="head">
+        <div class="num">Chapter <b>04</b> · Certifications</div>
+        <h2 id="h-certs">Fresh stamps<em></em></h2>
+      </div>
+      <div class="certs">
+        <div class="cert">
+          <div class="badge" aria-hidden="true">A</div>
+          <h5>Claude Certified Architect — Foundations</h5>
+          <div class="issuer">Anthropic</div>
+          <div class="valid">Valid · <b>Apr 26, 2026 — Oct 26, 2026</b><br>Cert No. unsnoayatc2b</div>
+        </div>
+        <div class="cert">
+          <div class="badge" aria-hidden="true">B</div>
+          <h5>Associate Integration Developer</h5>
+          <div class="issuer">Boomi</div>
+          <div class="valid">Valid · <b>Mar 15, 2026 — Mar 15, 2031</b></div>
+        </div>
+        <div class="cert">
+          <div class="badge" aria-hidden="true">D</div>
+          <h5>Data World Steward Certification</h5>
+          <div class="issuer">data.world · via Credly</div>
+          <div class="valid">Badge · <b>Credly-verified</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAJECTORY -->
+    <section id="track" aria-labelledby="h-track">
+      <div class="head">
+        <div class="num">Chapter <b>05</b> · Trajectory</div>
+        <h2 id="h-track">The short version, <em>in dates.</em></h2>
+      </div>
+      <div class="track">
+        <div class="row">
+          <div class="when">Oct 2025 — Present</div>
+          <div class="what">
+            <h6>AI / ML Engineer</h6>
+            <div class="org">Unisys · Bangalore</div>
+          </div>
+          <div class="detail">Building agentic AI platforms — <b>MCP tooling</b>, Azure AI Foundry orchestration, and
+            AWS Bedrock AgentCore integration across three shipped platforms.</div>
+        </div>
+        <div class="row">
+          <div class="when">Nov 2024 — Mar 2025</div>
+          <div class="what">
+            <h6>Data Science Intern</h6>
+            <div class="org">Extion</div>
+          </div>
+          <div class="detail"><b>Predictive Maintenance</b>, Real-Time Traffic Prediction, Fraud Detection, and a Lawyer
+            Recommendation System — hands-on ML on real-world business data.</div>
+        </div>
+        <div class="row">
+          <div class="when">Dec 2021 — Jun 2025</div>
+          <div class="what">
+            <h6>B.E., Information Science &amp; Engineering</h6>
+            <div class="org">CMR Institute of Technology, Bangalore</div>
+          </div>
+          <div class="detail">CGPA <b>9.19 / 10</b>.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p class="big">Let's build <em>something useful.</em></p>
+      <div class="links">
+        <a href="mailto:sunag.mp.carrer@gmail.com">
+          <span>sunag.mp@gmail.com</span><span class="arrow">↗</span>
+        </a>
+        <a href="https://www.linkedin.com/in/sunag-m-p-723450250" target="_blank" rel="noreferrer noopener">
+          <span>LinkedIn — /in/sunag-m-p</span><span class="arrow">↗</span>
+        </a>
+        <a href="https://github.com/SunagMP" target="_blank" rel="noreferrer noopener">
+          <span>GitHub — @SunagMP</span><span class="arrow">↗</span>
+        </a>
+        <a href="#currently">
+          <span>Back to work</span><span class="arrow">↑</span>
+        </a>
+      </div>
+      <div class="colophon">
+        <span>© Sunag M P · Bangalore, IN · 2026</span>
+        <span>Set in Iowan Old Style &amp; SF Mono · handmade with care</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
